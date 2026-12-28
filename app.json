@@ -8,6 +8,11 @@
     "newArchEnabled": true,
     "android": {
       "package": "com.ryanshelby.khichuri"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f9b3a00a-187a-43e9-bc8b-d2dcc57c6187"
+      }
     }
   }
 }
