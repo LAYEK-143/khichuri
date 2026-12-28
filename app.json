@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Khichuri Manager",
+    "slug": "khichuri-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.ryanshelby.khichuri"
+    }
+  }
+}
